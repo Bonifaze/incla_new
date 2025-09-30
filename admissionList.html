@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission List - InCLA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'InCLA-black': {
+                            100: '#0D0D0D'
+                        },
+                        'InCLA-purple': '#66165A',
+                        'InCLA-grey': {
+                            200: '#D1D1D1'
+                        },
+                        'InCLA-brown': '#8B4513',
+                        'InCLA-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'robotoSlab': ['Roboto Slab', 'serif']
+                    },
+                    backgroundImage: {
+                        'adList': 'url(./assets/images/adList.jpg)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <div class="bg-adList h-[170px] md:h-[300px] lg:h-[400px] max-h-[800px] w-full bg-center bg-no-repeat bg-cover text-lg md:text-2xl lg:text-4xl font-bold text-white 2xl:text-6xl flex items-center justify-center" style="background-color: rgba(102, 22, 90, 0.55); background-blend-mode: overlay;">
+            <h1>Admission List</h1>
+        </div>
+
+        <!-- Content Section -->
+        <div class="bg-InCLA-grey-200 p-4 md:p-10 lg:p-20 min-h-[400px] flex items-center justify-center">
+            <div class="bg-white rounded-lg p-10 text-center shadow-lg max-w-2xl mx-auto">
+                <div class="mb-6">
+                    <i class="fa fa-list-alt text-6xl text-InCLA-purple mb-4"></i>
+                </div>
+                <h2 class="text-2xl md:text-3xl font-bold text-InCLA-black-100 mb-4">Admission List</h2>
+                <p class="text-gray-600 text-lg mb-6">
+                    The admission list will be published here when available. Please check back regularly for updates.
+                </p>
+                <div class="space-y-4">
+                    <p class="text-sm text-gray-500">
+                        For admission inquiries, please contact the admissions office or visit the student portal.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="contact.html" class="bg-InCLA-purple text-white px-6 py-3 rounded-lg hover:bg-opacity-90 transition-all">
+                            Contact Admissions
+                        </a>
+                        <a href="https://portal.InCLA.edu.ng/admissions/login" class="bg-transparent border-2 border-InCLA-purple text-InCLA-purple px-6 py-3 rounded-lg hover:bg-InCLA-purple hover:text-white transition-all">
+                            Student Portal
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- External JavaScript -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

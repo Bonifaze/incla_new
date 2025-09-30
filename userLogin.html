@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - InCLA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'InCLA-black': {
+                            100: '#0D0D0D'
+                        },
+                        'InCLA-purple': '#66165A',
+                        'InCLA-grey': {
+                            200: '#D1D1D1'
+                        },
+                        'InCLA-brown': '#8B4513',
+                        'InCLA-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'robotoSlab': ['Roboto Slab', 'serif']
+                    },
+                    backgroundImage: {
+                        'login-bg': 'url(./assets/images/login-bg.jpg)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Main Content -->
+    <div class="bg-login-bg bg-blend-overlay bg-cover bg-center bg-no-repeat h-screen w-full relative" style="background-color: rgba(102, 22, 90, 0.85); background-blend-mode: overlay;">
+        <div class="max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto">
+            <div class="lg:grid lg:grid-cols-2 text-white relative h-screen">
+                <!-- Left Side Content -->
+                <div class="p-6 md:p-10">
+                    <!-- Logo -->
+                    <img 
+                        alt="logo"
+                        src="./assets/images/logo.png"
+                        class="max-md:w-12 max-md:h-12 lg:h-[80px] lg:w-[80px] rounded-full"
+                    />
+                    
+                    <!-- Title -->
+                    <h1 class="text-4xl lg:text-5xl mt-10 lg:mt-20 mb-1 lg:mb-3 2xl:text-6xl">InCLA</h1>
+                    <p class="text-nowrap lg:text-xl 2xl:text-3xl">Education Management System</p>
+                    
+                    <!-- Login Buttons -->
+                    <div class="flex flex-col md:flex-row gap-7 md:gap-10 mt-24 md:mt-16">
+                        <a href="https://portal.InCLA.edu.ng/staff/login" target="_blank" rel="noopener noreferrer" class="w-full">
+                            <button class="bg-white border-2 border-white w-full hover:bg-zinc-100 hover:scale-95 transition-all duration-300 px-6 py-3 rounded-lg">
+                                <span class="text-black text-xs lg:text-sm 2xl:text-lg text-nowrap font-semibold">LECTURER LOGIN</span>
+                            </button>
+                        </a>
+                        <a href="https://portal.InCLA.edu.ng/students/login" target="_blank" rel="noopener noreferrer" class="w-full">
+                            <button class="bg-transparent border-2 border-white w-full hover:bg-InCLA-purple hover:scale-95 transition-all duration-300 px-6 py-3 rounded-lg">
+                                <span class="text-xs lg:text-sm 2xl:text-lg text-nowrap font-semibold">STUDENT LOGIN</span>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Right Side Image -->
+                <div class="absolute right-0 bottom-20 hidden md:block">
+                    <div>
+                        <img 
+                            alt="holding phone"
+                            src="./assets/images/login-phone.png"
+                            class="md:max-lg:w-[150px] md:max-lg:h-[200px] xl:w-[400px] xl:h-[500px] 2xl:w-[600px] 2xl:h-[700px]"
+                        />
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Admin Login Button at Bottom -->
+            <div class="bg-white absolute bottom-0 left-0 w-screen">
+                <div class="w-screen h-fit p-6 max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto">
+                    <a href="https://portal.InCLA.edu.ng/staff/login" target="_blank" rel="noopener noreferrer">
+                        <button class="bg-InCLA-purple text-white px-6 py-3 rounded-lg hover:scale-95 transition-all duration-300 w-full md:w-fit">
+                            <span class="text-xs lg:text-sm 2xl:text-lg font-semibold">ADMIN LOGIN</span>
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

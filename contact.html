@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - InCLA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'InCLA-black': {
+                            100: '#0D0D0D'
+                        },
+                        'InCLA-purple': '#66165A',
+                        'InCLA-grey': {
+                            200: '#D1D1D1'
+                        },
+                        'InCLA-brown': '#8B4513',
+                        'InCLA-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'robotoSlab': ['Roboto Slab', 'serif']
+                    },
+                    backgroundImage: {
+                        'slide2': 'url(./assets/images/slideshow/1N0A7623.webp)',
+                        'contact-image': 'url(./assets/images/contact-image.jpg)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pb-10" style="background-color: #F2F2F2;">
+        <!-- Hero Section -->
+        <div class="bg-slide2 h-[170px] md:h-[300px] lg:h-[400px] max-h-[800px] bg-blend-overlay w-full bg-center bg-no-repeat bg-cover text-xl md:text-2xl lg:text-4xl font-bold text-white 2xl:text-6xl flex flex-col items-center justify-center gap-0" style="background-color: rgba(102, 22, 90, 0.55); background-blend-mode: overlay;">
+            <h1>Contact Us</h1><br />  
+        </div>
+
+        <!-- Contact Content -->
+        <div class="max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto flex flex-col lg:grid lg:grid-cols-2 lg:p-20 gap-16 lg:gap-32">
+            <!-- Contact Information -->
+            <div class="gap-5 bg-InCLA-blue lg:bg-transparent p-7 py-16 lg:p-0">
+                <h1 class="text-white lg:text-InCLA-black-100 text-lg md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl">Drop us a note and we'll get back to you, or use the details below to get in touch</h1>
+                
+                <!-- Email -->
+                <div class="bg-white p-2 lg:p-10 my-10 rounded-lg flex flex-col" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                    <p class="font-semibold">Email</p>
+                    <a href="mailto:info@InCLA.edu.ng" class="text-InCLA-purple hover:underline">info@InCLA.edu.ng</a>
+                </div>
+                
+                <!-- Phone -->
+                <div class="bg-white p-2 lg:p-10 mt-10 rounded-lg flex flex-col" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                    <p class="font-semibold">Phone</p>
+                    <a href="tel:08064758374" class="text-InCLA-purple hover:underline">(234) - 80 6475 8374</a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="p-7 lg:p-0">
+                <form action="" method="POST" class="grid grid-cols-1 gap-3">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" required class="rounded-lg p-2" style="box-shadow: 0px 4px 4px 0px #00000040;" />
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required class="rounded-lg p-2" style="box-shadow: 0px 4px 4px 0px #00000040;" />
+                    
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" maxlength="11" pattern="\d{10,11}" required class="rounded-lg p-2" style="box-shadow: 0px 4px 4px 0px #00000040;" />
+                    
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" cols="50" required class="rounded-lg p-2" style="box-shadow: 0px 4px 4px 0px #00000040;"></textarea>
+
+                    <button type="submit" id="submit" class="w-fit bg-InCLA-purple p-2 px-4 text-white rounded-lg hover:bg-opacity-90 transition-all">
+                        Send a message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- External JavaScript -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

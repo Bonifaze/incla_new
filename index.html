@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InCLA - Institute for Consecrated Life in Africa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'InCLA-black': {
+                            100: '#0D0D0D'
+                        },
+                        'InCLA-purple': '#66165A',
+                        'InCLA-grey': {
+                            200: '#D1D1D1'
+                        },
+                        'InCLA-brown': '#8B4513',
+                        'InCLA-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'robotoSlab': ['Roboto Slab', 'serif']
+                    },
+                    backgroundImage: {
+                        'home-about': 'url(./assets/images/home-about.jpg)',
+                        'slideshow-1': 'url(./assets/images/slideshow/1N0A7576.webp)',
+                        'slideshow-2': 'url(./assets/images/slideshow/1N0A7623.webp)',
+                        'slideshow-3': 'url(./assets/images/slideshow/1N0A7613.webp)',
+                        'slideshow-4': 'url(./assets/images/slideshow/1N0A7645.webp)',
+                        'slideshow-5': 'url(./assets/images/slideshow/1N0A7611.webp)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-[700px] w-full bg-no-repeat bg-center flex items-center justify-center">
+            <!-- Slideshow Images -->
+            <div class="absolute inset-0">
+                <img id="slide-0" src="./assets/images/slideshow/1N0A7576.webp" alt="Institute of Consecrated Life in Africa - Slide 1" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100">
+                <img id="slide-1" src="./assets/images/slideshow/1N0A7623.webp" alt="Institute of Consecrated Life in Africa - Slide 2" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+                <img id="slide-2" src="./assets/images/slideshow/1N0A7613.webp" alt="Institute of Consecrated Life in Africa - Slide 3" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+                <img id="slide-3" src="./assets/images/slideshow/1N0A7645.webp" alt="Institute of Consecrated Life in Africa - Slide 4" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+                <img id="slide-4" src="./assets/images/slideshow/1N0A7611.webp" alt="Institute of Consecrated Life in Africa - Slide 5" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-0">
+            </div>
+            
+            <!-- Overlay -->
+            <div class="absolute inset-0" style="background-color: #A041915C;"></div>
+            
+            <!-- Content -->
+            <div class="relative flex flex-col items-center gap-5 md:gap-20 mt-10 md:mt-16 max-w-screen max-sm:max-w-[640px] max-md:max-w-3xl max-lg:max-w-5xl max-xl:max-w-7xl max-2xl:max-w-screen-2xl mx-auto">
+                <h4 class="text-2xl md:text-3xl 2xl:text-4xl text-center font-medium text-white">
+                    Welcome To
+                </h4>
+
+                <h2 class="font-bold text-3xl md:text-4xl 2xl:text-5xl text-white text-center mx-5 md:mt-10 mt-4">
+                    Institute of Consecrated Life In <br class="hidden md:block"> Africa
+                </h2>
+                
+                <div class="flex items-center gap-5 mx-5">
+                    <!-- Apply Now Button -->
+                    <a href="https://portal.InCLA.edu.ng/admissions/login" target="_blank" rel="noopener noreferrer">
+                        <button class="bg-InCLA-purple h-11 rounded-lg flex items-center justify-center px-5 min-w-fit 2xl:h-20 hover:bg-opacity-90 transition-all">
+                            <p class="text-sm md:text-base 2xl:text-2xl font-bold text-white">Apply Now</p>
+                        </button>
+                    </a>
+
+                    <!-- Learn More Button -->
+                    <button class="bg-white h-11 rounded-lg flex items-center justify-center px-5 min-w-fit 2xl:h-20 hover:bg-gray-100 transition-all" onclick="window.location.href='about.html'">
+                        <p class="text-black text-sm md:text-base 2xl:text-2xl font-bold">Learn more</p>
+                    </button>
+                </div>
+                
+                <!-- Navigation Arrows -->
+                <div class="flex items-center gap-1 mt-10">
+                    <button onclick="previousSlide()" class="hover:opacity-75 transition-all">
+                        <img src="./assets/images/arrow-left.png" alt="Previous" class="w-8 h-8">
+                    </button>
+                    <button onclick="nextSlide()" class="hover:opacity-75 transition-all">
+                        <img src="./assets/images/arrow-left.png" alt="Next" class="w-8 h-8 rotate-180">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <div class="w-full py-20 px-5" style="background-color: #F2F2F2;">
+            <div class="sm:grid sm:grid-cols-3 sm:shrink-0 flex flex-col gap-8 max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto">
+                <!-- Feature 1: Online Learning -->
+                <div class="flex-1 h-64 md:h-full bg-InCLA-purple rounded-lg flex flex-col py-10 items-center justify-between gap-5" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                    <!-- Computer Icon -->
+                    <svg width="51" height="39" viewBox="0 0 51 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M45.0833 2H5.91667C3.75355 2 2 3.27312 2 4.84359V25.6965C2 27.267 3.75355 28.5401 5.91667 28.5401H45.0833C47.2464 28.5401 49 27.267 49 25.6965V4.84359C49 3.27312 47.2464 2 45.0833 2Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="M12.4444 36.123H38.5555M25.5 28.5401V36.123" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="flex flex-col gap-2.5 items-center px-9 md:max-lg:px-3 lg:px-5 mb-5">
+                        <h3 class="text-white font-bold text-lg lg:text-xl text-center 2xl:text-3xl">Online Learning</h3>
+                        <p class="text-sm lg:text-base text-white font-medium text-center 2xl:text-xl 2xl:font-normal">Our Online Learning Management System helps our students learn from any location.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Campus Life (Blue background) -->
+                <div class="flex-1 h-64 md:h-full bg-InCLA-blue rounded-lg flex flex-col py-10 items-center justify-between gap-5" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                    <!-- Hostel Icon -->
+                    <svg width="62" height="41" viewBox="0 0 62 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M58.9 17.7994H52.7V4.44984H55.8V0H6.2V4.44984H9.3V17.7994H3.1C2.27783 17.7994 1.48933 18.0338 0.907969 18.451C0.326606 18.8683 0 19.4342 0 20.0243V40.0486H62V20.0243C62 19.4342 61.6734 18.8683 61.092 18.451C60.5107 18.0338 59.7222 17.7994 58.9 17.7994ZM37.2 35.5987V26.699H24.8V35.5987H15.5V4.44984H46.5V35.5987H37.2Z" fill="white"/>
+                        <path d="M21 8.99048H27.3333V13.3495H21V8.99048ZM33.6667 8.99048H40V13.3495H33.6667V8.99048ZM21 17.7085H27.3333V22.0676H21V17.7085ZM33.6667 17.7085H40V22.0676H33.6667V17.7085Z" fill="white"/>
+                    </svg>
+                    <div class="flex flex-col gap-2.5 items-center px-9 md:max-lg:px-3 lg:px-5 mb-5">
+                        <h3 class="text-white font-bold text-lg lg:text-xl text-center 2xl:text-3xl">Campus Life</h3>
+                        <p class="text-sm lg:text-base text-white font-medium text-center 2xl:text-xl 2xl:font-normal">Students total wellbeing is at the center of all we do.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Our Programs -->
+                <div class="flex-1 h-64 md:h-full bg-InCLA-purple rounded-lg flex flex-col py-10 items-center justify-between gap-5" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                    <!-- Book Icon -->
+                    <svg width="51" height="39" viewBox="0 0 51 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2 4.5C2 3.11929 3.11929 2 4.5 2H23.5C24.8807 2 26 3.11929 26 4.5V34.5C26 35.8807 24.8807 37 23.5 37H4.5C3.11929 37 2 35.8807 2 34.5V4.5Z" stroke="white" stroke-width="3"/>
+                        <path d="M26 4.5C26 3.11929 27.1193 2 28.5 2H47.5C48.8807 2 50 3.11929 50 4.5V34.5C50 35.8807 48.8807 37 47.5 37H28.5C27.1193 37 26 35.8807 26 34.5V4.5Z" stroke="white" stroke-width="3"/>
+                        <path d="M26 19.5H26" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <div class="flex flex-col gap-2.5 items-center px-9 md:max-lg:px-3 lg:px-5 mb-5">
+                        <h3 class="text-white font-bold text-lg lg:text-xl text-center 2xl:text-3xl">Our Programs</h3>
+                        <p class="text-sm lg:text-base text-white font-medium text-center 2xl:text-xl 2xl:font-normal">Our course contents are enriched with knowledge & skills for todays world.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section class="w-full h-fit p-5 md:p-10 flex justify-center" style="background-color: #F2F2F2;">
+            <div class="w-full h-[10%] bg-white rounded-lg flex flex-col-reverse md:grid md:grid-cols-2 gap-10 md:max-lg:gap-5 md:p-5 lg:p-14 max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto" style="box-shadow: 0px 4px 4px 0px #00000040;">
+                <div class="flex flex-col justify-center p-5">
+                    <h2 class="text-InCLA-black-100 font-bold mb-5 -mt-10 md:mt-0 font-robotoSlab text-lg lg:text-xl 2xl:text-3xl">ABOUT US</h2>
+                    <p class="md:leading-loose md:text-lg text-sm lg:text-lg 2xl:text-2xl">InCLA is a unique Institute of
+                        Consecrated Life in Africa owned by the Claretian Missionaries. It is an institute that
+                        offers specialization in Consecrated life. This institution was conceived for a re-sensitization
+                        in the study of Consecrated life, a call to rethink our faith, beliefs, and philosophy of life.</p>
+                    <button class="bg-InCLA-purple h-11 rounded-lg flex items-center justify-center px-8 mt-5 w-full md:w-fit 2xl:h-20 hover:bg-opacity-90 transition-all" style="box-shadow: 0px 4px 4px 0px #00000040;" onclick="window.location.href='about.html'">
+                        <p class="text-base font-bold text-white lg:text-base 2xl:text-xl">Read More</p>
+                    </button>
+                </div>
+                <div class="w-full h-[200px] md:h-full bg-cover bg-top bg-no-repeat rounded-t-lg md:rounded-lg" style="background-image: url('./assets/images/slideshow/1N0A7625.webp'); box-shadow: 0px 4px 4px 0px #00000040;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="p-5 md:p-20 lg:p-40 flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat bg-black/40 bg-blend-overlay" style="background-image: url('./assets/images/slideshow/20230924_132928.webp');">
+            <div class="flex flex-col items-center w-full max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto">
+                <p class="text-center xl:max-w-[65%] text-white text-sm md:max-lg:text-lg lg:text-xl 2xl:text-3xl 2xl:leading-relaxed">For additional information regarding the institute, please email or call us. You may also fill the contact form on the website.</p>
+                <button class="bg-InCLA-purple h-11 rounded-lg flex items-center justify-center px-8 mt-10 2xl:h-20 hover:bg-opacity-90 transition-all" onclick="window.location.href='contact.html'">
+                    <p class="text-sm lg:text-base font-normal 2xl:text-xl text-white">Contact us</p>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

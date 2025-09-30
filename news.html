@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events - InCLA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'InCLA-black': {
+                            100: '#0D0D0D'
+                        },
+                        'InCLA-purple': '#66165A',
+                        'InCLA-grey': {
+                            200: '#D1D1D1'
+                        },
+                        'InCLA-brown': '#8B4513',
+                        'InCLA-blue': '#1E3A8A'
+                    },
+                    fontFamily: {
+                        'robotoSlab': ['Roboto Slab', 'serif']
+                    },
+                    backgroundImage: {
+                        'contact-image': 'url(./assets/images/slideshow/DSC05364.webp)'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-robotoSlab">
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pb-10 lg:pb-20">
+        <!-- Hero Section -->
+        <div class="bg-contact-image h-[170px] md:h-[300px] lg:h-[400px] max-h-[800px] w-full bg-center bg-no-repeat bg-cover text-lg md:text-2xl lg:text-4xl font-bold text-white 2xl:text-6xl flex flex-col items-center justify-center gap-0" style="background-color: rgba(102, 22, 90, 0.3); background-blend-mode: overlay;">
+            <h1>News and Events</h1>
+        </div>
+
+        <!-- News Grid -->
+        <div class="max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto">
+            <div class="md:grid md:grid-cols-3 mt-10 text-black" id="news-grid">
+                <!-- News items will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="flex justify-center mt-10">
+            <div class="flex space-x-2" id="pagination">
+                <!-- Pagination buttons will be populated by JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        // News data
+        const latestUpdate = [
+            {
+                image: './assets/images/slideshow/DSC05364.webp',
+                category: 'ACADEMIC',
+                title: 'New Academic Year Begins',
+                content: 'We are excited to welcome new students to our academic programs. Our comprehensive curriculum continues to provide quality theological education and formation for consecrated life in Africa.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/1N0A7651.webp',
+                category: 'EVENTS',
+                title: 'Consecrated Life Week 2024',
+                content: 'Join us for our annual Consecrated Life Week featuring workshops, seminars, and spiritual formation sessions designed to deepen understanding of religious vocation.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/1N0A7576.webp',
+                category: 'PROGRAMS',
+                title: 'Masters Program Enrollment',
+                content: 'Applications are now open for our Masters in Theology of Consecrated Life program. This comprehensive program offers specialized courses in various theological disciplines.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/DSC00681.webp',
+                category: 'COMMUNITY',
+                title: 'Community Outreach Initiative',
+                content: 'Our students and faculty engage in community service projects that demonstrate the practical application of theological principles in everyday life.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/20230928_071833.webp',
+                category: 'RESEARCH',
+                title: 'Theological Research Conference',
+                content: 'Annual conference showcasing research in African theology, interfaith dialogue, and contemporary issues in consecrated life.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/DSC07442.webp',
+                category: 'FORMATION',
+                title: 'Spiritual Formation Retreat',
+                content: 'Monthly retreats designed to support the spiritual growth and formation of students in their journey of consecrated life.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/1N0A7645.webp',
+                category: 'ACADEMICS',
+                title: 'Certificate Programs Available',
+                content: 'Explore our various certificate programs including Catechesis, Counseling Psychology, Leadership, and Spiritual Direction.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/1N0A7611.webp',
+                category: 'ADMISSIONS',
+                title: 'Admission Requirements Updated',
+                content: 'Review the updated admission requirements for all our programs. We welcome applications from qualified candidates across Africa.',
+                href: '#',
+            },
+            {
+                image: './assets/images/slideshow/20230924_132928.webp',
+                category: 'LIBRARY',
+                title: 'New Library Resources',
+                content: 'Our library has been expanded with new theological texts, digital resources, and research materials to support student learning.',
+                href: '#',
+            }
+        ];
+
+        const ITEMS_PER_PAGE = 3;
+        let currentPage = 1;
+
+        function renderNewsItems(page) {
+            const startIndex = (page - 1) * ITEMS_PER_PAGE;
+            const endIndex = startIndex + ITEMS_PER_PAGE;
+            const pageItems = latestUpdate.slice(startIndex, endIndex);
+            
+            const newsGrid = document.getElementById('news-grid');
+            newsGrid.innerHTML = '';
+            
+            pageItems.forEach(item => {
+                const newsItem = document.createElement('div');
+                newsItem.className = 'flex-1 h-fit text-black flex flex-col gap-5 p-5 my-5';
+                newsItem.innerHTML = `
+                    <img src="${item.image}" alt="News Image" class="w-full h-full max-h-[200px] object-cover object-top">
+                    <div class="flex flex-col gap-3.5">
+                        <p class="text-InCLA-purple text-xs lg:text-sm 2xl:text-xl">${item.category}</p>
+                        <h3 class="font-bold text-lg lg:text-xl 2xl:text-3xl">${item.title}</h3>
+                        <p class="text-sm lg:text-base leading-relaxed md:max-lg:text-justify 2xl:text-2xl">
+                            ${item.content}
+                        </p>
+                        <a href="${item.href}" class="inline-block">
+                            <button class="w-full lg:w-fit bg-InCLA-purple/90 hover:bg-InCLA-purple px-3 py-2 mt-2 text-white rounded-lg transition-colors lg:text-sm 2xl:text-xl">
+                                Read more
+                            </button>
+                        </a>
+                    </div>
+                `;
+                newsGrid.appendChild(newsItem);
+            });
+        }
+
+        function renderPagination() {
+            const totalPages = Math.ceil(latestUpdate.length / ITEMS_PER_PAGE);
+            const pagination = document.getElementById('pagination');
+            pagination.innerHTML = '';
+            
+            // Previous button
+            if (currentPage > 1) {
+                const prevBtn = document.createElement('button');
+                prevBtn.className = 'px-3 py-2 mx-1 text-InCLA-purple border border-InCLA-purple rounded hover:bg-InCLA-purple hover:text-white transition-colors';
+                prevBtn.textContent = 'Previous';
+                prevBtn.onclick = () => {
+                    currentPage--;
+                    renderNewsItems(currentPage);
+                    renderPagination();
+                };
+                pagination.appendChild(prevBtn);
+            }
+            
+            // Page numbers
+            for (let i = 1; i <= totalPages; i++) {
+                const pageBtn = document.createElement('button');
+                pageBtn.className = `px-3 py-2 mx-1 rounded transition-colors ${
+                    i === currentPage 
+                        ? 'bg-InCLA-purple text-white' 
+                        : 'text-InCLA-purple border border-InCLA-purple hover:bg-InCLA-purple hover:text-white'
+                }`;
+                pageBtn.textContent = i;
+                pageBtn.onclick = () => {
+                    currentPage = i;
+                    renderNewsItems(currentPage);
+                    renderPagination();
+                };
+                pagination.appendChild(pageBtn);
+            }
+            
+            // Next button
+            if (currentPage < totalPages) {
+                const nextBtn = document.createElement('button');
+                nextBtn.className = 'px-3 py-2 mx-1 text-InCLA-purple border border-InCLA-purple rounded hover:bg-InCLA-purple hover:text-white transition-colors';
+                nextBtn.textContent = 'Next';
+                nextBtn.onclick = () => {
+                    currentPage++;
+                    renderNewsItems(currentPage);
+                    renderPagination();
+                };
+                pagination.appendChild(nextBtn);
+            }
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Render initial news items and pagination
+            renderNewsItems(currentPage);
+            renderPagination();
+        });
+    </script>
+    <script src="assets/js/components.js"></script>
+</body>
+</html>

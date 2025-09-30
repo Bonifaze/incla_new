@@ -1,0 +1,213 @@
+<!-- Header Component - Exact Next.js Match -->
+<div class="bg-white flex items-center justify-between xl:justify-center" style="box-shadow: 0px 4px 4px 0px #00000040;">
+    <nav class="h-24 z-10 flex items-center justify-between max-w-full sm:max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-7xl 2xl:max-w-screen-2xl mx-auto px-3 w-full">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-4 md:gap-7">
+            <img src="./assets/images/logo.png" alt="InCLA Logo" class="w-10 h-14 md:w-16 md:h-20 object-cover">
+            <h1 class="text-2xl lg:text-4xl 2xl:text-6xl font-bold">InCLA</h1>
+        </a>
+
+        <!-- Mobile Hamburger Icon -->
+        <div class="lg:hidden z-10 flex items-center" id="mobile-hamburger">
+            <button class="text-2xl">
+                <i class="fa fa-bars p-4" id="hamburger-icon"></i>
+            </button>
+        </div>
+
+        <!-- Navigation links for large screens -->
+        <div class="lg:flex items-center hidden">
+            <button class="flex items-center" onclick="window.location.href='userLogin.html'">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="mr-2">
+                    <path d="M12 12C14.7614 12 17 9.76142 17 7C17 4.23858 14.7614 2 12 2C9.23858 2 7 4.23858 7 7C7 9.76142 9.23858 12 12 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M20.5899 22C20.5899 18.13 16.7399 15 11.9999 15C7.25991 15 3.40991 18.13 3.40991 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="text-base lg:text-lg font-bold text-InCLA-black-100 hover:text-InCLA-purple">Login</span>
+            </button>
+            <ul class="flex items-center min-w-fit">
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="index.html">
+                        <div class="flex">Home</div>
+                    </a>
+                </li>
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="about.html">
+                        <div class="flex">About</div>
+                    </a>
+                </li>
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="#">
+                        <div class="flex">
+                            Admission
+                            <div class="ml-1">
+                                <i class="fa fa-angle-down"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <ul class="absolute top-7 bg-white z-10 p-2 hidden group-hover:!block min-w-fit text-nowrap shadow-lg rounded-md">
+                        <div class="relative flex flex-col gap-2 w-full">
+                            <li>
+                                <a href="admissionReq.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Admission Requirements</a>
+                            </li>
+                            <li>
+                                <a href="https://portal.InCLA.edu.ng/admissions/login" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Apply Now</a>
+                            </li>
+                            <li>
+                                <a href="admissionList.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Admission List</a>
+                            </li>
+                        </div>
+                    </ul>
+                </li>
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="#">
+                        <div class="flex">
+                            Academics
+                            <div class="ml-1">
+                                <i class="fa fa-angle-down"></i>
+                            </div>
+                        </div>
+                    </a>
+                    <ul class="absolute top-7 bg-white z-10 p-2 hidden group-hover:!block min-w-fit text-nowrap shadow-lg rounded-md">
+                        <div class="relative flex flex-col gap-2 w-full">
+                            <li>
+                                <a href="academicPro.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Academic programs</a>
+                            </li>
+                            <li>
+                                <a href="lMasters.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Licentiate/Masters</a>
+                            </li>
+                            <li>
+                                <a href="diploma.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Diploma in the Theology of the consecrated life</a>
+                            </li>
+                            <li>
+                                <a href="certificate.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Certificate in the Theology of the consecrated life</a>
+                            </li>
+                            <li>
+                                <a href="clweek.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Consecrated life week</a>
+                            </li>
+                            <li>
+                                <a href="retreat.html" class="block w-full text-InCLA-black-100 m-3 hover:bg-InCLA-purple hover:text-white rounded-md px-4 py-1 transition-all duration-200">Retreat services</a>
+                            </li>
+                        </div>
+                    </ul>
+                </li>
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="news.html">
+                        <div class="flex">News</div>
+                    </a>
+                </li>
+                <li class="min-w-fit mx-2 relative group hover:bg-InCLA-purple rounded-md px-4">
+                    <a class="text-base lg:text-lg 2xl:text-2xl font-bold text-InCLA-black-100 hover:text-white" href="contact.html">
+                        <div class="flex">Contact</div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="fixed inset-0 z-50 bg-white transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden">
+            <div class="flex flex-col h-full">
+                <!-- Mobile Menu Header -->
+                <div class="flex items-center justify-between p-4 border-b">
+                    <img src="./assets/images/logo.png" alt="InCLA Logo" class="h-8">
+                    <button id="mobile-close" class="p-2">
+                        <i class="fas fa-times text-xl text-gray-600"></i>
+                    </button>
+                </div>
+                
+                <!-- Mobile Navigation -->
+                <nav class="flex-1 overflow-y-auto">
+                    <div class="px-4 py-2">
+                        <a href="index.html" class="block py-3 text-gray-700 hover:text-InCLA-purple border-b border-gray-100">Home</a>
+                        <a href="about.html" class="block py-3 text-gray-700 hover:text-InCLA-purple border-b border-gray-100">About</a>
+                        
+                        <!-- Mobile Admission Dropdown -->
+                        <div class="border-b border-gray-100">
+                            <button class="mobile-dropdown-toggle w-full flex items-center justify-between py-3 text-gray-700 hover:text-InCLA-purple">
+                                <span>Admission</span>
+                                <i class="fas fa-chevron-down transition-transform duration-200"></i>
+                            </button>
+                            <div class="mobile-dropdown-menu hidden pl-4 pb-2">
+                                <a href="admissionReq.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Admission Requirements</a>
+                                <a href="https://portal.InCLA.edu.ng/admissions/login" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Apply Now</a>
+                                <a href="admissionList.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Admission List</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Mobile Academics Dropdown -->
+                        <div class="border-b border-gray-100">
+                            <button class="mobile-dropdown-toggle w-full flex items-center justify-between py-3 text-gray-700 hover:text-InCLA-purple">
+                                <span>Academics</span>
+                                <i class="fas fa-chevron-down transition-transform duration-200"></i>
+                            </button>
+                            <div class="mobile-dropdown-menu hidden pl-4 pb-2">
+                                <a href="academicPro.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Academic programs</a>
+                                <a href="lMasters.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Licentiate/Masters</a>
+                                <a href="diploma.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Diploma in the Theology of the consecrated life</a>
+                                <a href="certificate.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Certificate in the Theology of the consecrated life</a>
+                                <a href="clweek.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Consecrated life week</a>
+                                <a href="retreat.html" class="block py-2 text-sm text-gray-600 hover:text-InCLA-purple">Retreat services</a>
+                            </div>
+                        </div>
+                        
+                        <a href="news.html" class="block py-3 text-gray-700 hover:text-InCLA-purple border-b border-gray-100">News</a>
+                        <a href="contact.html" class="block py-3 text-gray-700 hover:text-InCLA-purple border-b border-gray-100">Contact</a>
+                    </div>
+                </nav>
+                
+                <!-- Mobile Login Button -->
+                <div class="p-4 border-t">
+                    <a href="userLogin.html" class="flex items-center justify-center w-full py-3 px-4 bg-InCLA-purple text-white rounded-lg hover:bg-InCLA-purple/90 transition-colors">
+                        <i class="fas fa-user mr-2"></i>
+                        <span>Login</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<script>
+// Mobile menu toggle functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburger = document.getElementById('mobile-hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileClose = document.getElementById('mobile-close');
+    const hamburgerIcon = hamburger.querySelector('.hamburger-icon');
+    
+    // Open mobile menu
+    hamburger.addEventListener('click', function() {
+        mobileMenu.classList.remove('translate-x-full');
+        mobileMenu.classList.add('translate-x-0');
+        hamburgerIcon.classList.remove('fa-bars');
+        hamburgerIcon.classList.add('fa-times');
+    });
+    
+    // Close mobile menu
+    function closeMobileMenu() {
+        mobileMenu.classList.remove('translate-x-0');
+        mobileMenu.classList.add('translate-x-full');
+        hamburgerIcon.classList.remove('fa-times');
+        hamburgerIcon.classList.add('fa-bars');
+    }
+    
+    mobileClose.addEventListener('click', closeMobileMenu);
+    
+    // Mobile dropdown toggles
+    const dropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+    dropdownToggles.forEach(toggle => {
+        toggle.addEventListener('click', function() {
+            const dropdownMenu = this.nextElementSibling;
+            const chevron = this.querySelector('i');
+            
+            dropdownMenu.classList.toggle('hidden');
+            chevron.classList.toggle('rotate-180');
+        });
+    });
+    
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+        if (!hamburger.contains(event.target) && !mobileMenu.contains(event.target)) {
+            closeMobileMenu();
+        }
+    });
+});
+</script>
